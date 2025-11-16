@@ -7,6 +7,11 @@ packages:
 ignoreWorkspaceRootCheck: true
 shellEmulator: true
 
+catalog:
+  '@types/react': ^19.2.2
+  clsx: ^2.1.1
+  react: ^18.0.0
+  tailwind-merge: ^3.4.0
 catalogs:
   cli:
     '@antfu/eslint-config': ^6.2.0
