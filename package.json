@@ -1,7 +1,7 @@
 {
   "name": "shadch-ui-utils",
   "type": "module",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "packageManager": "pnpm@10.20.0",
   "description": "_description_",
   "author": "Hairyf <wwu710632@gmail.com>",
