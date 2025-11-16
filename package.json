@@ -1,5 +1,5 @@
 {
-  "name": "shadch-ui-utils",
+  "name": "shadcn-ui-utils",
   "type": "module",
   "version": "0.0.1",
   "packageManager": "pnpm@10.20.0",
@@ -7,12 +7,12 @@
   "author": "Hairyf <wwu710632@gmail.com>",
   "license": "MIT",
   "funding": "https://github.com/sponsors/antfu",
-  "homepage": "https://github.com/antfu/shadch-ui-utils#readme",
+  "homepage": "https://github.com/antfu/shadcn-ui-utils#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/antfu/shadch-ui-utils.git"
+    "url": "git+https://github.com/antfu/shadcn-ui-utils.git"
   },
-  "bugs": "https://github.com/antfu/shadch-ui-utils/issues",
+  "bugs": "https://github.com/antfu/shadcn-ui-utils/issues",
   "keywords": [],
   "sideEffects": false,
   "exports": {

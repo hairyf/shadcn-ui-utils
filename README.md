@@ -1,4 +1,4 @@
-# shadch-ui-utils
+# shadcn-ui-utils
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
@@ -14,13 +14,13 @@ I don't like Shadcn UI making some of my own things in my warehouse, so
 
 <!-- Badges -->
 
-[npm-version-src]: https://img.shields.io/npm/v/shadch-ui-utils?style=flat&colorA=080f12&colorB=1fa669
-[npm-version-href]: https://npmjs.com/package/shadch-ui-utils
-[npm-downloads-src]: https://img.shields.io/npm/dm/shadch-ui-utils?style=flat&colorA=080f12&colorB=1fa669
-[npm-downloads-href]: https://npmjs.com/package/shadch-ui-utils
-[bundle-src]: https://img.shields.io/bundlephobia/minzip/shadch-ui-utils?style=flat&colorA=080f12&colorB=1fa669&label=minzip
-[bundle-href]: https://bundlephobia.com/result?p=shadch-ui-utils
-[license-src]: https://img.shields.io/github/license/hairy/shadch-ui-utils.svg?style=flat&colorA=080f12&colorB=1fa669
-[license-href]: https://github.com/hairy/shadch-ui-utils/blob/main/LICENSE
+[npm-version-src]: https://img.shields.io/npm/v/shadcn-ui-utils?style=flat&colorA=080f12&colorB=1fa669
+[npm-version-href]: https://npmjs.com/package/shadcn-ui-utils
+[npm-downloads-src]: https://img.shields.io/npm/dm/shadcn-ui-utils?style=flat&colorA=080f12&colorB=1fa669
+[npm-downloads-href]: https://npmjs.com/package/shadcn-ui-utils
+[bundle-src]: https://img.shields.io/bundlephobia/minzip/shadcn-ui-utils?style=flat&colorA=080f12&colorB=1fa669&label=minzip
+[bundle-href]: https://bundlephobia.com/result?p=shadcn-ui-utils
+[license-src]: https://img.shields.io/github/license/hairy/shadcn-ui-utils.svg?style=flat&colorA=080f12&colorB=1fa669
+[license-href]: https://github.com/hairy/shadcn-ui-utils/blob/main/LICENSE
 [jsdocs-src]: https://img.shields.io/badge/jsdocs-reference-080f12?style=flat&colorA=080f12&colorB=1fa669
-[jsdocs-href]: https://www.jsdocs.io/package/shadch-ui-utils
+[jsdocs-href]: https://www.jsdocs.io/package/shadcn-ui-utils
